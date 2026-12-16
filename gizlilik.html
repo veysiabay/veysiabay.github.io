@@ -29,6 +29,7 @@
     <li>Giriş yaptıysan market puanın, toplam oyun süren, oynadığın gün sayısı, aldığın kıyafetler ve dayanıklılıkları hesabına bağlı olarak Firebase Firestore'da saklanır; yalnızca sen görebilirsin.</li>
     <li>Giriş yaptıysan oyunda kaldığın bina (insan ve zombi modu için ayrı) hesabına bağlı olarak Firebase Firestore'da saklanır; yalnızca sen görebilirsin.</li>
     <li>"Birlikte oyna" odasına girdiğinde oyuncu adın, seçtiğin karakter, skorun ve labirentteki anlık konumun aynı odadaki oyunculara gösterilir. Bu bilgiler Firebase Realtime Database'te tutulur; odadan çıkınca ya da bağlantın kopunca senin kaydın silinir.</li>
+    <li>Google ile giriş yaptığında oyun açıkken "çevrim içi" görünürsün: oyuncu adın ve bulunduğun odanın kodu, giriş yapmış diğer oyunculara arkadaş listesinde gösterilir. Arkadaşına gönderdiğin "birlikte oyna" daveti (adın ve oda kodu) yalnızca o kişiye görünür. Bu bilgiler Firebase Realtime Database'te tutulur; oyunu kapatınca ya da bağlantın kopunca çevrim içi kaydın silinir, davet cevaplanınca ya da birkaç dakika içinde düşer.</li>
   </ul>
 
   <h2>3. Reklamlar ve çerezler</h2>
